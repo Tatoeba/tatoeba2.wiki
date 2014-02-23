@@ -1,1 +1,1 @@
-Welcome to the tatoeba2 wiki!
+Please see the [main Tatoeba wiki](http://en.wiki.tatoeba.org/articles/show/main#).
