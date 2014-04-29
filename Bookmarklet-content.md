@@ -1,3 +1,6 @@
+## Introduction
+See [Bookmarklets](http://en.wiki.tatoeba.org/articles/show/bookmarklets) for an introduction to bookmarklets, including instructions for installing them.
+
 ## Link To This Sentence
 The following bookmarklet should be executed from the page for a sentence (A) to which you want to link another sentence (B). It prompts you for the URL or sentence number of sentence B.
  
