@@ -1,3 +1,3 @@
 The following bookmarklet should be executed from the page for a sentence (A) to which you want to link another sentence (B). It prompts you for the URL or sentence number of sentence B.
  
-<a href="javascript:var%20a=window.prompt('Enter%20the%20URL%20or%20number%20of%20the%20sentence%20to%20link%20to%20this%20one','');if(a!=null){var%20t=/(http:\/\/tatoeba.org\/[a-z]{3}\/sentences\/show\/)?([1-9][0-9]*)/;var%20r=a.match(t);if(r!=null){var%20an=r[2];location.href=location.href.replace('sentences/show','links/add')+'/'+an};}">LinkToThisSentence</a>
+`javascript:var%20a=window.prompt('Enter%20the%20URL%20or%20number%20of%20the%20sentence%20to%20link%20to%20this%20one','');if(a!=null){var%20t=/(http:\/\/tatoeba.org\/[a-z]{3}\/sentences\/show\/)?([1-9][0-9]*)/;var%20r=a.match(t);if(r!=null){var%20an=r[2];location.href=location.href.replace('sentences/show','links/add')+'/'+an};}`
