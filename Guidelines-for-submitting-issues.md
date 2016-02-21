@@ -5,7 +5,7 @@ Everyone is free to create issues (you just need a GitHub account), but in order
 [6]: https://github.com/Tatoeba/tatoeba2/issues
 
 
-# Before submitting an issue
+## Before submitting an issue
 
 1. Create issues only when you have identified a specific problem that would require changes in Tatoeba's code. For everything else, use [Tatoeba's Wall][1] or contact us [by email][4]. For instance, if you have a question regarding how Tatoeba works, do not create an issue for it, but use the Wall or contact us by email.
 2. If your have identified a security issue, contact us by email rather than creating an issue.
@@ -20,7 +20,7 @@ Everyone is free to create issues (you just need a GitHub account), but in order
 [5]: https://help.github.com/categories/managing-projects/
 
 
-# Focus on describing the problem
+## Focus on describing the problem
 
 When creating new issues, the main thing we would like you to remember is to **focus on describing the problem**, not the solution. You may not have all the knowledge to provide a good solution for a certain problem, and we do not expect you to. You are still very welcome to suggest one or several solutions for the problem, but providing the solution alone is not enough. We won't implement any solution without understanding the original problem.
 
@@ -30,7 +30,7 @@ More concretely:
 * For enhancements, tell us first what annoys you with a certain feature. What are you trying to do, and cannot achieve efficiently, or cannot achieve at all? Only after you have explained what is wrong, you can suggest how things could be better.
 
 
-# Tips for writing good issues
+## Tips for writing good issues
 
 ### The title
 
@@ -46,6 +46,6 @@ More concretely:
 * If you need to share a big chunk of code, or of text, you can use tools like [bpaste](https://bpaste.net/).
 
 
-# Any question?
+## Any question?
 
 If you have any additional question related to submitting issues on GitHub, or if something in this article was not clear enough for you, please let us know: team@tatoeba.org.
