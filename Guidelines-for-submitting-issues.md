@@ -35,7 +35,7 @@ More concretely:
 ### The title
 
 * Avoid vague titles. For instance "Strange bug" is not a good title. Try to be more specific, so that we have an idea of what the issue is about. For instance "Error when searching sentences with special characters" is a better title.
-* Try to keep the title below ~150 characters. We don't need to understand the whole problem from the title, we just need to have an overall idea of what it is about.
+* Try to keep the title below ~150 characters. 100 characters is already a quite long title. We don't need to understand the whole problem from the title, we just need to have an overall idea of what it is about.
 * Don't add meta information in the title. For instance, don't add things such as "Bug" or "Important" in the title. We have labels for that, and someone with the permission to label issues will add the relevant label(s) on your issues.
 
 ### The description
