@@ -44,8 +44,3 @@ More concretely:
 * If the bug is a visual bug, take a screenshot of it, so that we can see how it looks like for you. Maybe it doesn't look the same for us.
 * In general, give us as much detail as possible. For instance, if you tried to add a new sentence, and it didn't save properly, rather than simply saying "I tried to add a sentence and it didn't work", tell us exactly what was the sentence you tried to add.
 * If you need to share a big chunk of code, or of text, you can use tools like [bpaste](https://bpaste.net/).
-
-
-## Any question?
-
-If you have any additional question related to submitting issues on GitHub, or if something in this article was not clear enough for you, please let us know: team@tatoeba.org.
