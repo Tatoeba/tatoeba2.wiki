@@ -36,6 +36,7 @@ If you're going to work on something that you haven't found in our issues, conta
 3. About the description of your pull request.
   * The first line of your description should be: `This pull request addresses issue #{number}.`. This alone can be enough for the description.
   * You may want to add a summary or some explanation about the changes and choices that you made.
+  * We expect you to test your code locally before you commit. It can happen however that for some reason, you were not able to test something. If that is the case, please mention it in your description.
 
 
 ## Pull requests addressing unlisted issues
@@ -52,3 +53,4 @@ If you're going to work on something that you haven't found in our issues, conta
   * By submitting a pull request that does not address any documented issue, you are basically both submitting an issue and submitting a technical solution for it.
   * Therefore the first part of your description should explain the problem you're trying to solve. Read our [Guidelines for submitting issues](https://github.com/Tatoeba/tatoeba2/wiki/Guidelines-for-submitting-issues) in order to have a better idea of what we expect to see there.
   * After explaining the problem, you may want to add a summary or some explanation about the changes and the choices that you made.
+  * We expect you to test your code locally before you commit. It can happen however that for some reason, you were not able to test something. If that is the case, please mention it in your description.
