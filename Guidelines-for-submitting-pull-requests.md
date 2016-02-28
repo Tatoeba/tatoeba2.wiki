@@ -4,6 +4,7 @@ This article should help you look like a pro when submitting a pull request to T
 
 This article will not cover what are pull requests and to create a pull request. There are other articles and documentation out there that will explain it better than we can. Google is your friend, but here are some articles that may help:
 
+* https://help.github.com/articles/using-pull-requests/
 * https://guides.github.com/activities/contributing-to-open-source/#contributing
 * http://www.thinkful.com/learn/github-pull-request-tutorial/#Using-Branches
 * http://readwrite.com/2014/07/02/github-pull-request-etiquette
