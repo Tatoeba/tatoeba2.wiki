@@ -63,6 +63,6 @@ The severity of an issue does not always correlate with how soon it gets fixed. 
 
 ### Priority
 
-We do not have, and do not plan to have priority labels.
+We do not have, and do not plan to have, priority labels.
 
-We used to have priority labels (namely `priority:low`, `priority:medium` and `priority:high`) but these labels have been removed. We do not have any reliable formula to define priority and it was never a driver for us to solve a certain issue before another.
+We used to have such labels (namely `priority:low`, `priority:medium` and `priority:high`) but they have been removed because we do not have any reliable formula to define priority and priority was never a driver for us to solve a certain issue before another.
