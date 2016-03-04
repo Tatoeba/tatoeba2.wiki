@@ -26,8 +26,8 @@ Note that when there is no clear, written, agreed specifications of what a featu
 
 ### Status
 
-* [`status:pending`][status:pending] - The issue is being analyzed and discussed, but has no solution yet. This label is useful for non-developers who would like to help find solutions for issues that are currently in the spotlight.
-* [`status:accepted`][status:accepted] - A satisfying solution has been found and there is enough information for developers to implement it. This label is useful for developers to know what they can safely work on.
+* [`status:pending`][status:pending] - The issue is being analyzed and discussed, but has no solution yet or is still missing information. This label is useful for non-developers who would like to help define issues and/or find solutions for issues that are currently in the spotlight.
+* [`status:accepted`][status:accepted] - The issue is valid and there is enough information to start implementing a solution. This label is useful for developers to quickly find issues they can safely work on.
 * [`status:rejected`][status:rejected] - The issue is considered to be likely invalid, or likely not something that we can fix. An issue that is marked as rejected will not be closed right away. We leave it open another couple of weeks for members to react before we decide to really close it.
 
 [status:pending]: https://github.com/Tatoeba/tatoeba2/labels/status:pending
