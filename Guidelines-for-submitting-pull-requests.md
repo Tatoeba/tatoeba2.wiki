@@ -40,7 +40,7 @@ If you're going to work on something that you haven't found in our issues, conta
   * We expect you to test your code locally before you commit. It can happen however that for some reason, you were not able to test something. If that is the case, please mention it in your description.
 
 
-## Pull requests addressing unlisted issues
+## Pull requests addressing an unlisted issue
 
 1. About the name of the branch.
   * You can name it as you want. Of course, preferably, it should have something to do with the problem you're trying to solve.
