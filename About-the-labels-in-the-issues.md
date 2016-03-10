@@ -1,5 +1,7 @@
 This article explains the meaning of the [labels][1] that we are using in our [issues][2].
 
+We are in the process of cleaning up our labels therefore some issues may not be labelled as explained in this article, but our goal is to review all the issues so that the labels correspond to what is described in this article.
+
 [1]:https://github.com/Tatoeba/tatoeba2/labels
 [2]:https://github.com/Tatoeba/tatoeba2/issues
 
