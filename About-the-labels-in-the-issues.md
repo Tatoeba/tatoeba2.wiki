@@ -1,9 +1,3 @@
-------
-
-**This article is still in draft phase.**
-
-------
-
 This article explains the meaning of the [labels][1] that we are using in our [issues][2].
 
 [1]:https://github.com/Tatoeba/tatoeba2/labels
