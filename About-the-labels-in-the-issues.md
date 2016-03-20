@@ -40,6 +40,8 @@ Note that when there is no clear, written, agreed specifications of what a featu
 
 Only issues that have been accepted should have an effort label. We cannot estimate the effort before deciding on a solution.
 
+The effort label is obviously not going to be always very accurate, but it gives an indicator for developers to decide what they can work on.
+
 [effort:low]: https://github.com/Tatoeba/tatoeba2/labels/effort:low
 [effort:medium]: https://github.com/Tatoeba/tatoeba2/labels/effort:medium
 [effort:high]: https://github.com/Tatoeba/tatoeba2/labels/effort:high
