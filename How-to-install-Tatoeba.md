@@ -131,11 +131,13 @@ USE tatoeba;
 
 #### From Trang's database
 
-The easiest solution is to download the copy of [Trang's local database](https://dl.dropboxusercontent.com/u/953908/tatoeba/tatoeba_database.zip) (**60 MB**). It contains data from 2010, that is around 600k sentences. You can import the database with the following command (which can several minutes to run, or one hour, depending on your computer's spec):
+The easiest solution is to download the copy of [Trang's local database](https://dl.dropboxusercontent.com/u/953908/tatoeba/tatoeba_database.zip) (**60 MB**). It contains data from 2010, that is around 600k sentences. You can import the database with the following command:
 
 ```
 mysql -u username [-p] database_name < tatoeba_database.sql
 ```
+
+It can take several minutes to run, or one hour, depending on your computer's spec.
 
 Once the database is imported, you will probably need to execute some of the scripts in `docs/database/updates`, to ensure that the database structure is up to date. To know which scripts you need to execute, check the modification date of the file `tatoeba_database.sql` and execute all the scripts in `docs/database/updates` that are strictly later than that date. For instance if the date is 2015-05-10, you will need to execute `2015-05-24.sql`, `2015-06-04.sql`, etc.
 
