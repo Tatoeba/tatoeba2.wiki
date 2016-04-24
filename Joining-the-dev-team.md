@@ -10,7 +10,7 @@ The first thing you need to do is to contact us and let us know about you. There
 
 You can keep it short and simply say you would like to join the dev team, and tell us your **GitHub username** (required). But we would appreciate if you tell us a bit about yourself as well (optional):
 
-- Where are you from? Which languages do yo speak?
+- Where are you from? Which languages do you speak?
 - How much experience you have in programming/web development? Don't worry, you don't need to be an expert or anything.
 - How did you discover Tatoeba and what is your username on Tatoeba (if you have an account)?
 - Is there something specific you'd like to work on?
