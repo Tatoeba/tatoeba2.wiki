@@ -21,7 +21,7 @@ You can keep it short and simply say you would like to join the dev team, and te
 Our source code is hosted on [Github](https://github.com/Tatoeba/tatoeba2) so you'll need to create an account there, if you don't already have one. 
 If you are new to Git and/or Github, you'll have to spend a bit of time learning about it. You'll especially need to understand how to submit a pull request. **Please read [our guidelines][1].**
 
-You can take a look at our [issues](https://github.com/Tatoeba/tatoeba2/issues) and see if there's any problem listed in there that you'd like to try and solve. If you want to get started ASAP, you should focus in priority on the ones that are labeled [status:accepted](https://github.com/Tatoeba/tatoeba2/labels/status%3Aaccepted) because the other issues still need to be discussed and analyzed.
+You can take a look at our [issues](https://github.com/Tatoeba/tatoeba2/issues) and see if there's any problem listed in there that you'd like to try and solve. If you want to get started ASAP, you should focus in priority on the ones that are labeled [status:accepted](https://github.com/Tatoeba/tatoeba2/labels/status%3Aaccepted) because the other issues still need to be discussed and analyzed. You can also check the ones labeled [bug](https://github.com/Tatoeba/tatoeba2/labels/bug).
 
 [1]: https://github.com/Tatoeba/tatoeba2/wiki/Guidelines-for-submitting-pull-requests
 
