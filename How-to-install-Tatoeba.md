@@ -142,7 +142,9 @@ It can take more or less one hour, depending on your computer's spec.
 
 Once the database is imported, you will probably need to execute some of the scripts in `docs/database/updates`, to ensure that the database structure is up to date. To know which scripts you need to execute, check the modification date of the file `tatoeba_database.sql` and execute all the scripts in `docs/database/updates` that are strictly later than that date. For instance if the date is 2015-05-10, you will need to execute `2015-05-24.sql`, `2015-06-04.sql`, etc.
 
-Within this database, the passwords for all users have been set to `123`.
+You will also have to execute the scripts in `docs/database/triggers`.
+
+Within this database, the passwords for all users have been set to `123`, except for user `TRANG` which password is `1234`.
 
 #### From the scripts in docs/database
 
