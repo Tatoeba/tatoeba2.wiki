@@ -109,6 +109,7 @@ In the file `app/config/database.php`, set your MySQL login, password and databa
         'encoding' => 'utf8'
     );
 ```
+If you are using a PHP version ulterior to 5.4.4, you may have to change the driver from `mysql` to `mysqli`.
 
 You don't have to worry about the rest of the file at this stage.
 
@@ -137,7 +138,7 @@ The easiest solution is to download the copy of [Trang's local database](https:/
 mysql -u username [-p] database_name < tatoeba_database.sql
 ```
 
-It can take several minutes to run, or one hour, depending on your computer's spec.
+It can take more or less one hour, depending on your computer's spec.
 
 Once the database is imported, you will probably need to execute some of the scripts in `docs/database/updates`, to ensure that the database structure is up to date. To know which scripts you need to execute, check the modification date of the file `tatoeba_database.sql` and execute all the scripts in `docs/database/updates` that are strictly later than that date. For instance if the date is 2015-05-10, you will need to execute `2015-05-24.sql`, `2015-06-04.sql`, etc.
 
