@@ -51,7 +51,8 @@ Later on, if you are motivated to continue in the long term with us, we will mov
 
 If you managed to find an issue you want to work on, you can start right away. Just let us know that you want to work on that issue by posting a comment saying "I would like to work on this issue". Don't hesitate to ask questions if the issue does not have enough information.
 
-You don't have to wait to be invited to our team and you don't have to wait for a confirmation from us before you start working on an issue. Just post your comment and start working in it.
+You don't have to wait to be invited to our team and you don't have to wait for a confirmation from us before you start working on an issue. Just post your comment and start working in it. 
+Make sure however that you are not starting an issue that is already assigned to someone. If an issue is assigned, it means the assignee is working on it, or at least plans to.
 
 If you haven't found any issue you could work on, somebody (most likely [Trang](https://github.com/trang)) will try to find for you an issue that should be easy enough to get started.
 
