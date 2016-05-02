@@ -34,7 +34,7 @@ The instructions to install Tatoeba can be found in the [README](https://github.
 
 If you have any trouble installing and running Tatoeba locally, do not hesitate to ask for help in the Google group or on IRC (server: freenode, channel: #tatoeba).
 
-You should then explore the code. In order to not get lost in the code, you will need to learn about [CakePHP](http://cakephp.org/). We currently use version **1.3**.
+You should then explore the code. In order to not get lost in the code, you will need to learn about [CakePHP](http://cakephp.org/). We currently use [version **1.3**](http://book.cakephp.org/1.3/en/).
 Note: Tatoeba's code is located in the `app` folder. You don't really need to look at the other folders.
 
 
