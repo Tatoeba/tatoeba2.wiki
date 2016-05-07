@@ -2,30 +2,84 @@
 
 1. We use 4 spaces for indentation. No tabs.
 2. Lines should not exceed 85 characters.
+3. Brackets for `class` and `function` are on a new line. All other brackets are on the same line as the statement.
+4. It is not allowed to omit brackets for `if`'s, and it is not allowed to use ternary operator.
+5. We use underscores for function names in the controllers, camelCase in the models. CSS is a mess, but if you'll be creating new CSS classes, use hyphens.
+6. There's no actual rule regarding the use of single vs. double quotes. Just use the type of quote that makes the most sense to you.
 
 Other rules are more easily explained by an example rather than words. So below is a piece of code that illustrates the main rules for the code style in Tatoeba. This is just to give you a general idea where to put spaces, brackets, parenthesis, etc.
 
-```
-function doSomething($param1, $param2)
+```php
+<?php
+class MyController extends SomeController
 {
-    $array1 = array('a', 'b', 'c');
+    public $uses = array('SomeModel');
 
-    $array2 = array(
-        'key1' => 'value1'
-        'key2' => array(
-            'subkey1' => 'subvalue1',
-            'subkey2' => 'subvalue2'
-        )
-    );
+    /**
+     * Documentation.
+     *
+     * @param string $a Description of $a.
+     * @param string $b Description of $b.
+     *
+     * @return void
+     */
+    public function controller_actions_have_underscores($a = null, $b = null)
+    {
+        $value = null;
 
-    if ($param1 && $param2) {
-        // some code
-    } else if ($param1) {
-        // some code
-    } else {
-        // some code
+        if ($a) {
+            $value = $this->_some_private_controller_function();
+        } else if ($b) {
+            $value = $this->Model->modelFunctionsAreCamelCase();
+        } else {
+            $value = __("Doesn't matter.", true);
+        }
+
+        $this->set('value', $value);
+    }
+
+    /**
+     * Private functions start with an underscore.
+     *
+     * @return int
+     */
+    private function _some_private_controller_function()
+    {
+        $array1 = array('a', 'b', 'c');
+
+        // If the array is too long, indent it like this.
+        $array2 = array(
+            'key1' => 'value1'
+            'key2' => array(
+                'subkey1' => 'subvalue1',
+                'subkey2' => 'subvalue2'
+            )
+        );
+
+        switch ($number) {
+            case '1':
+                // some code
+                break;
+            case '2':
+                // some code
+                break;
+            default:
+                // some code
+                break;
+        }
+
+        while ($number < $otherNumber) {
+            $number++;
+        }
+
+        for ($i; $i < $number; $i++) {
+            // some code
+        }
+
+        return 42;
     }
 }
+?>
 ```
 
 
