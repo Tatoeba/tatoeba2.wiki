@@ -3,12 +3,9 @@ Somehow you've stumbled upon Tatoeba, found the project (very?) interesting and 
 
 ## Get in touch with us
 
-The first thing you need to do is to contact us and let us know about you. There are 2 main ways to get in touch with us:
+The first thing you'll want to do is to get in touch with us: simply join our [Gitter chatroom](https://gitter.im/Tatoeba/tatoeba2?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge), and say hello.
 
-- **Google group**: you should use in priority our [Google group](https://groups.google.com/forum/#!forum/tatoebaproject) to announce that you'd like to join the dev team. Note that the Google group is public and anyone on the Internet can see your post.
-- **Email:** team@tatoeba.org (if you are too shy to post in the Google group).
-
-You can keep it short and simply say you would like to join the dev team, and tell us your **GitHub username** (required). But we would appreciate if you tell us a bit about yourself as well (optional):
+Optionally, you can tell us a bit about yourself:
 
 - Where are you from? Which languages do you speak?
 - How much experience you have in programming/web development? Don't worry, you don't need to be an expert or anything.
