@@ -140,7 +140,7 @@ mysql -u username [-p] database_name < tatoeba_database.sql
 
 It can take more or less one hour, depending on your computer's spec.
 
-Once the database is imported, you will probably need to execute some of the scripts in `docs/database/updates`, to ensure that the database structure is up to date. To know which scripts you need to execute, check the modification date of the file `tatoeba_database.sql` and execute all the scripts in `docs/database/updates` that are strictly later than that date. For instance if the date is 2015-05-10, you will need to execute `2015-05-24.sql`, `2015-06-04.sql`, etc.
+Once the database is imported, you will need to execute some of the scripts in `docs/database/updates`, to ensure that the database structure is up to date. The current `tatoeba_database.sql` file has been exported on 2015-05-10, therefore you have to execute all the scripts in `docs/database/updates` that are strictly later than that date: `2015-05-24.sql`, `2015-06-04.sql`, etc.
 
 You will also have to execute the scripts in `docs/database/triggers`.
 
