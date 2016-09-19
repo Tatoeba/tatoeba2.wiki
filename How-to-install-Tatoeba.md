@@ -24,7 +24,7 @@ Clone our [Git repository](https://github.com/Tatoeba/tatoeba2). You can use the
 git clone https://github.com/Tatoeba/tatoeba2.git
 ```
 
-If you are using XAMPP, make sure that your local repository is stored under xampp\htdocs (for example, c:\xampp\htdocs). Otherwise there may be permissions issues.
+If you are using XAMPP, make sure that your local repository is stored under ```xampp\htdocs``` (for example, ```c:\xampp\htdocs```). Otherwise there may be permissions issues.
 
 
 ## 3. Set up a virtual host
