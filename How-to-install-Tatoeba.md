@@ -1,4 +1,4 @@
-This article explains all the steps to install Tatoeba manually. It is meant primarily developers who are using Windows and therefore cannot use [Imouto][1] to install Tatoeba.
+This article explains all the steps required to install Tatoeba manually. It is meant primarily for developers who are using Windows and therefore cannot use [Imouto][1] to install Tatoeba.
 
 If you are a Linux or Mac user, we highly recommend that you use [Imouto][1] to install Tatoeba so that you do not have to configure everything manually.
 
@@ -7,11 +7,11 @@ If you are a Linux or Mac user, we highly recommend that you use [Imouto][1] to 
 
 ## 1. Required tools
 
-* You will need the usual Apache/PHP/MySQL. [XAMPP](http://www.apachefriends.org/) will do the trick.
+* You will need the usual Apache/PHP/MySQL. [XAMPP](http://www.apachefriends.org/) will do the trick. It should be fine to use the most recent stable version of XAMPP (currently 5.6.24). Using too old a version can create problems.
 * You will need a Git client. You can use [Github for Windows](https://windows.github.com/).
 
 For your information, in the production server, we use the following versions:
-- Nginx 1.2.1 (we don't use Apache but Nginx in production, but it is completely fine if you use Apache for local development)
+- Nginx 1.2.1 (though it is completely fine if you use Apache for local development)
 - MySQL 5.5.38
 - PHP 5.4.4
 
@@ -56,7 +56,7 @@ Here's briefly how to set up a virtual host.
 If you are using XAMPP, this file should be in `C:\xampp\apache\conf\extra`.
 
 
-2) You will need to to edit your hosts file (you may find this file in `C:\Windows\System32\drivers\etc`) and add:
+2) You will need to to edit your hosts file (which you may find in `C:\Windows\System32\drivers\etc`) and add:
 
 ```
 127.0.0.1    tatoeba.dev
@@ -68,7 +68,7 @@ To edit your hosts file on Windows, make sure that:
 
 
 
-You should be able to find more detailed tutorial by googling it. Here are some links:
+You should be able to find a more detailed tutorial by googling it. Here are some links:
 
 * http://sawmac.com/xampp/virtualhosts/ (Windows)
 * http://austinpassy.com/tutorials/setting-up-virtual-hosts-wordpress-multisite-with-xampp-on-windows-7/ (Windows)
@@ -81,9 +81,9 @@ You should be able to find more detailed tutorial by googling it. Here are some 
 
 ### 4.1. core.php
 
-Copy the file `app/config/core.php.template` and name it `core.php`.
+Create a copy of the file `app/config/core.php.template` in the same directory and name it `core.php`.
 
-Make sure you have the search and autotranscription disabled otherwise it can generate some error messages because you won't have the necessary tools installed.
+Make sure you have the search and autotranscription disabled. Otherwise some error messages may be generated because you won't have the necessary tools installed. You can enable them later.
 
 ```
 Configure::write('Search.enabled', false);
@@ -93,9 +93,9 @@ Configure::write('AutoTranscriptions.enabled', false);
 
 ### 4.2. database.php
 
-Copy the file `app/config/database.php.template` and name it `database.php`.
+Create a copy of the file `app/config/database.php.template` in the same directory and name it `database.php`.
 
-In the file `app/config/database.php`, set your MySQL login, password and database in the $default array. For instance, if your login is `root`, your password is `somepassword` and your database name will be `tatoeba`, you will have the following:
+In the file `app/config/database.php`, set your MySQL login, password and database in the $default array. For instance, if your login is `root`, your password is empty, and your database name is `tatoeba`, you will have the following:
 
 ```
     var $default = array(
@@ -103,13 +103,13 @@ In the file `app/config/database.php`, set your MySQL login, password and databa
         'persistent' => false,
         'host' => 'localhost',
         'login' => 'root',
-        'password' => 'somepassword',
+        'password' => '',
         'database' => 'tatoeba',
         'prefix' => '',
         'encoding' => 'utf8'
     );
 ```
-If you are using a PHP version ulterior to 5.4.4, you may have to change the driver from `mysql` to `mysqli`.
+If you are using a PHP version older than 5.4.4, you may have to change the driver from `mysql` to `mysqli`.
 
 You don't have to worry about the rest of the file at this stage.
 
@@ -119,7 +119,7 @@ You don't have to worry about the rest of the file at this stage.
 
 ### 5.1. Create the database
 
-The name you use for your database needs to be the name you've set in `app/core/database.php`. In this article we're be using the name `tatoeba`. 
+The name you use for your database needs to be the name you've set in `app/core/database.php`. In this article, we use the name `tatoeba`. 
 
 Make sure you have started Apache and MySQL from the XAMPP Control Panel. Now you can issue "mysql -u root" to start MySQL from a prompt. Issue these commands:
 
@@ -132,19 +132,21 @@ USE tatoeba;
 
 #### From Trang's database
 
-The easiest solution is to download the copy of [Trang's local database](https://dl.dropboxusercontent.com/u/953908/tatoeba/tatoeba_database.zip) (**60 MB**). It contains data from 2010, that is around 600k sentences. You can import the database with the following command:
+The easiest solution is to download the copy of [Trang's local database](https://dl.dropboxusercontent.com/u/953908/tatoeba/tatoeba_database.zip) (**60 MB**). It contains data from 2010, with around 600K sentences. You can import the database with the following command (where you can omit "-p password" if you are using an empty password):
 
 ```
-mysql -u username [-p] database_name < tatoeba_database.sql
+mysql -u username [-p password] database_name < tatoeba_database.sql
 ```
 
-It can take more or less one hour, depending on your computer's spec.
+It can take anywhere from ten minutes to an hour, depending on your computer.
 
-Once the database is imported, you will need to execute some of the scripts in `docs/database/updates`, to ensure that the database structure is up to date. The current `tatoeba_database.sql` file has been exported on 2015-05-10, therefore you have to execute all the scripts in `docs/database/updates` that are strictly later than that date: `2015-05-24.sql`, `2015-06-04.sql`, etc.
+Once the database is imported, you will need to execute some of the scripts in `docs/database/updates`, to ensure that the database structure is up to date. The current `tatoeba_database.sql` file was exported on 2015-05-10, so execute all the scripts in `docs/database/updates` that are strictly newer: `2015-05-24.sql`, `2015-06-04.sql`, etc.
 
-You will also have to execute the scripts in `docs/database/triggers`.
+Until [issue #1312](https://github.com/Tatoeba/tatoeba2/issues/1312) is fixed, you will also need to execute two scripts in `docs/database/tables`: `vocabulary.sql` and `users_vocabulary.sql`.
 
-Within this database, the passwords for all users have been set to `123`, except for user `TRANG` which password is `1234`.
+Finally, you will need to execute the scripts in `docs/database/triggers`.
+
+Within this database, the passwords for all users have been set to `123`, except for user `TRANG`, whose password is `1234`.
 
 #### From the scripts in docs/database
 
@@ -168,7 +170,7 @@ The passwords are `123456` for all these usernames.
 
 ## Other things you may have to configure
 
-If you have completed everything above, you should normally be able to go to http://tatoeba.dev and see Tatoeba running and you should be able to log into an account. If it is not working, you may need to configure a few more things.
+If you have completed everything above, you should normally be able to go to http://tatoeba.dev and see Tatoeba running, and you should be able to log into an account. If it is not working, you may need to configure a few more things.
 	
 
 ### tmp folder writable
@@ -177,7 +179,7 @@ Make sure your `/app/tmp/cache` and all folders in it (models, persistent, views
 
 ### thread_stack for XAMPP on a Mac
 
-You'll need to up the default thread_stack from 64K to 256K.
+You'll need to increase the value of thread_stack from the default 64K to 256K.
 `/Applications/XAMPP/xamppfiles/etc/my.cnf`
 `thread_stack = 256K`
 
@@ -226,16 +228,16 @@ These will give you two users, TRANG and MUIRIEL. TRANG (User.5) will have the p
 
 5) Run the batch file.
 
-6) Say "yes" and "yes". It will prompt you to drop the tables and create new ones. The script executes the commands in the aco, aro and aros_acos file in docs/database/acl. These files define the permissions.
+6) Answer "y" ("yes") twice when prompted to drop the tables and create new ones. The script executes the commands in the `aco`, `aro` and `aros_acos` files in `docs/database/acl`. These files define the permissions.
 
 
 ## Other Things to Install
 
 These can be ignored for local development of the code, but need to be installed in order to get the app fully operational.
 
-* imagick (for resizing images for profile avatars)
-* Sphinx search engine
+* `imagick` (for resizing images for profile avatars)
+* Sphinx search engine (see [Running Sphinx with Tatoeba on Windows](https://github.com/Tatoeba/tatoeba2/wiki/Running-Sphinx-with-Tatoeba-on-Windows))
 * Furigana
-* autocompletion for tags is based on suggestd (TODO put link an explanation on how to compile/use it)
-* for Chinese/Cantonese the transliteration is generated by sinoparserd (TODO add more explanation)
-* language autodetection is based on tatodetect 
+* `suggestd` for tag autocompletion (TODO: add link with explanation of how to compile/use it)
+* `sinoparserd` for transliteration for Chinese/Cantonese (TODO: add more explanation)
+* `tatodetect` for language autodetection  
