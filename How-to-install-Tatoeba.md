@@ -31,7 +31,7 @@ If you are using XAMPP, make sure that your local repository is stored under ```
 
 The point of setting up a virtual host is that instead of going to a URL like `http://localhost/tatoeba2`, you go to a custom URL. In this article we will use `http://tatoeba.dev/` for the custom URL.
 
-This is needed because CakePHP (the framework on which Tatoeba's code is based) will not handle the URL rewriting properly if you try to browse through a subdirectory. You will get some error saying something like "The action tatoeba2 is not defined in controller PagesController".
+This is needed because CakePHP (the framework on which Tatoeba's code is based) will not handle the URL rewriting properly if you try to browse through a subdirectory. You will get an error that says something like "The action tatoeba2 is not defined in controller PagesController".
 
 Here's briefly how to set up a virtual host.
 
