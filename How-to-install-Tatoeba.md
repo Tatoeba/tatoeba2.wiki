@@ -142,8 +142,6 @@ It can take anywhere from ten minutes to an hour, depending on your computer.
 
 Once the database is imported, you will need to execute some of the scripts in `docs/database/updates`, to ensure that the database structure is up to date. The current `tatoeba_database.sql` file was exported on 2015-05-10, so execute all the scripts in `docs/database/updates` that are strictly newer: `2015-05-24.sql`, `2015-06-04.sql`, etc.
 
-Until [issue #1312](https://github.com/Tatoeba/tatoeba2/issues/1312) is fixed, you will also need to execute two scripts in `docs/database/tables`: `vocabulary.sql` and `users_vocabulary.sql`.
-
 Finally, you will need to execute the scripts in `docs/database/triggers`.
 
 Within this database, the passwords for all users have been set to `123`, except for user `TRANG`, whose password is `1234`.
