@@ -43,7 +43,7 @@ indexer --all --rotate -c C:\Dev\sphinxdata\sphinx.conf
 ```
 Note that for ~500,000 sentences, it can take about one hour to index. The more sentences, the longer it takes.
 
-5) You will see some erros at the beginning when running the indexation.
+5) You will see some errors at the beginning when running the indexation.
 ```
 ERROR: index 'common_index': key 'path' not found.
 indexing index 'cjk_common_index'...
