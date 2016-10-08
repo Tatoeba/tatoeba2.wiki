@@ -28,7 +28,7 @@
 
 1) You need to generate a config file (`sphinx.conf`). From the console, go to Tatoeba's root folder, then execute:
 ```
-./cake/console/cake -app app sphinx_conf > sphinx.conf
+.\cake\console\cake -app app sphinx_conf > sphinx.conf
 ```
 
 2) From here, there will be a file created in Tatoeba's root folder, named `sphinx.conf`. 
