@@ -10,6 +10,7 @@ We are in the process of cleaning up our labels therefore some issues may not be
 
 * [`enhancement`][enhancement] - The issue describes a problem that requires a modification in the current functionalities of Tatoeba, to provide a better user experience. This enhancement can be some optimization (for instance making something load faster), or can be the implementation of a completely new feature.
 * [`bug`][bug] - The issue describes a problem with a feature that doesn't work as expected.
+* [`optimization`][optimization] - The issue describes a problem of performance, which can cause slow response time for end users.
 * [`lang-request`][lang-request] - The issue contains a request related to languages in Tatoeba: [adding a new language][3], changing the icon or changing the name of a language.
 
 Note that when there is no clear, written, agreed specifications of what a feature is supposed to do (which is currently the case with Tatoeba), the line between a bug and an enhancement is not always obvious. This can result in some issues being labelled `enhancement` instead of `bug` or vice versa.
