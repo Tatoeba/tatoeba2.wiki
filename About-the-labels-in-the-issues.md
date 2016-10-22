@@ -17,8 +17,8 @@ Note that when there is no clear, written, agreed specifications of what a featu
 
 [enhancement]: https://github.com/Tatoeba/tatoeba2/labels/enhancement
 [bug]: https://github.com/Tatoeba/tatoeba2/labels/bug
-[regression]: https://github.com/Tatoeba/tatoeba2/labels/regression
 [lang-request]: https://github.com/Tatoeba/tatoeba2/labels/lang-request
+[optimization]: https://github.com/Tatoeba/tatoeba2/labels/optimization
 [3]: http://en.wiki.tatoeba.org/articles/show/new-language-request
 
 
