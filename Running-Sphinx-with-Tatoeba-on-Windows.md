@@ -49,13 +49,7 @@ ERROR: index 'common_index': key 'path' not found.
 indexing index 'cjk_common_index'...
 ERROR: index 'cjk_common_index': key 'path' not found.
 ```
-You can ignore these errors. This is an explanation from sysko, the developer who did the initial implementation of Sphinx in Tatoeba:
-
-> this error is normal, its just that for factorizing index options i ve
->
-> created two ¨fake¨ index one for everyone (common_index)  and one for
->
-> asian languages (cjk_common_index).  So nothing to worry about.
+You can ignore these errors. sysko, the developer who did the initial implementation of Sphinx in Tatoeba, explains that they are an artifact of the two fake indexes that he created, one for all languages (common_index), and one for Asian languages (cjk_common_index).
 
 # Starting/stopping sphinx
 
