@@ -9,7 +9,7 @@ On Server:
 - [Install Composer]()
 
 
-~~~~
+----
 
 Changed things:
 
