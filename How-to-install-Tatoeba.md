@@ -1,3 +1,7 @@
+:warning: This article is outdated since we upgraded to CakePHP 2.9.
+
+------
+
 This article explains all the steps required to install Tatoeba manually. It is meant primarily for developers who are using Windows and therefore cannot use [Imouto][1] to install Tatoeba.
 
 If you are a Linux or Mac user, we highly recommend that you use [Imouto][1] to install Tatoeba so that you do not have to configure everything manually.
