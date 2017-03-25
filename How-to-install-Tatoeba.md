@@ -136,7 +136,7 @@ USE tatoeba;
 
 #### From Trang's database
 
-The easiest solution is to download the copy of [Trang's local database](https://dl.dropboxusercontent.com/u/953908/tatoeba/tatoeba_database.zip) (**60 MB**). It contains data from 2010, with around 600K sentences. You can import the database with the following command (where you can omit "-p password" if you are using an empty password):
+The easiest solution is to download the copy of [Trang's local database](https://www.dropbox.com/s/06ubtwrmxr1ae04/tatoeba_database.zip?dl=0) (**60 MB**). It contains data from 2010, with around 600K sentences. You can import the database with the following command (where you can omit "-p password" if you are using an empty password):
 
 ```
 mysql -u username [-p password] database_name < tatoeba_database.sql
