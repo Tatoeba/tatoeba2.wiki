@@ -1,61 +1,59 @@
-## Install Sphinx
+## Installing Sphinx
 
-1) Download Sphinx: http://sphinxsearch.com/downloads/release/. Choose the version "w/MySQL+PgSQL+libstemmer+id64 support".
+1) [Download Sphinx](http://sphinxsearch.com/downloads/archive/). We are using version `2.2.11` in production but you may pick a more recent one if you wish. Choose the version "w/MySQL+PgSQL+libstemmer+id64 support".
 
-2) Extract it wherever you want. In my case, I renamed the folder from `sphinx-XXXXXXX` to simply `sphinx` and placed it in `C:\Dev`, so that the root path is `C:\Dev\sphinx`. I'll use this folder the rest of these instructions.
+2) Create a folder where you will install Sphinx and set up some additional folders for Sphinx to work. In these instructions, we will use the folder `C:\tatoeba\sphinx`. 
 
-3) You need to create some files and folders where Sphinx will store its data. In my case, I created the following:
-  * C:\Dev\sphinxdata\indices (folder)
-  * C:\Dev\sphinxdata\log (folder)
-  * C:\Dev\sphinxdata\searchd.pid (file)
-  * C:\Dev\sphinxdata\binlog (folder)
+3) Extract the zip file into `C:\tatoeba\sphinx\search` and add `C:\Dev\sphinx\search\bin` into your PATH environment variable.
 
-4) You need to edit the `app/config/database.php` file to point to these folders.
+4) Create the additional folders needed by Sphinx, as well as the `.pid` file:
+    * C:\Dev\sphinx\indices (folder)
+    * C:\Dev\sphinx\log (folder)
+    * C:\Dev\sphinx\binlog (folder)
+    * C:\Dev\sphinx\searchd.pid (file)
+
+5) Edit the `app/Config/database.php` file in Tatoeba to point to these folders and `.pid` file:
 ```
 	var $sphinx = array(
+		'host' => 'localhost',
 		'port' => 9312,
-		'indexdir' => 'C:\Dev\sphinxdata\indices',
+		'sphinxql_port' => 9306,
+		'indexdir' => 'C:\Dev\sphinx\indices',
 		'socket' => '',
-		'logdir' => 'C:\Dev\sphinxdata\log',
-		'pidfile' => 'C:\Dev\sphinxdata\searchd.pid',
-		'binlog_path' => 'C:\Dev\sphinxdata\binlog'
+		'logdir' => 'C:\Dev\sphinx\log',
+		'pidfile' => 'C:\Dev\sphinx\searchd.pid',
+		'binlog_path' => 'C:\Dev\sphinx\binlog'
 	);
 ```
 
-5) You need to add `C:\Dev\sphinx\bin` into your PATH environment variable.
+## Indexing the sentences
 
-# Index the sentences
-
-1) You need to generate a config file (`sphinx.conf`). From the console, go to Tatoeba's root folder, then execute:
+1) Generate the config file (`sphinx.conf`). From the console, go to Tatoeba's root folder then execute:
 ```
-.\cake\console\cake -app app sphinx_conf > sphinx.conf
+app/Console/cake sphinx_conf > C:\tatoeba\sphinx\sphinx.conf
 ```
 
-2) From here, there will be a file created in Tatoeba's root folder, named `sphinx.conf`. 
-You can move this file wherever you want. In my case, I moved it to `C:\Dev\sphinxdata\sphinx.conf`.
+2) Make sure the file generated is encoded with UTF-8. If not, you may use a text editor like Notepad++ to convert the file to UTF-8.
 
-3) I personally run into the issue that the file does not have the correct encoding so whenever 
-I generate it, I open it with Notepad++ and change the encoding. The encoding needs to be `UTF-8`.
-
-4) From here, first make sure you have MySQL running, then you can index the sentences with the following command.
+3) Start MySQL if it's not already started, then index the sentences with the following command:
 ```
 indexer --all --rotate -c C:\Dev\sphinxdata\sphinx.conf
 ```
-Note that for ~500,000 sentences, it can take about one hour to index. The more sentences, the longer it takes.
+For ~500,000 sentences it can take about one hour to index. The more sentences, the longer it takes.
 
-5) You will see some errors at the beginning when running the indexation.
+4) You will see some errors at the beginning when running the indexation.
 ```
 ERROR: index 'common_index': key 'path' not found.
 indexing index 'cjk_common_index'...
 ERROR: index 'cjk_common_index': key 'path' not found.
 ```
-You can ignore these errors. sysko, the developer who did the initial implementation of Sphinx in Tatoeba, explains that they are an artifact of the two fake indexes that he created, one for all languages (common_index), and one for Asian languages (cjk_common_index).
+You can ignore these errors. They are an artifact of two fake indexes: one for all languages (common_index), and one for Asian languages (cjk_common_index).
 
-# Starting/stopping sphinx
+## Starting/stopping Sphinx
 
 To start Sphinx:
 ```
-searchd -c C:\Dev\sphinxdata\sphinx.conf
+searchd -c C:\tatoeba\sphinx\sphinx.conf
 ```
 
 To stop Sphinx, you can just `Ctrl + C`.
