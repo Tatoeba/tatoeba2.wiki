@@ -16,42 +16,40 @@ There's just one thing you have to do: **let us know**, because we would like to
 
 If your goal is to solve one of [our issues](https://github.com/Tatoeba/tatoeba2/issues), then post a quick comment on the issue to say "I'd like to work on this".
 
-If you're going to work on something that you haven't found in our issues, contact us and explain the problem you'd like to solve:
-- via email: team@tatoeba.org
-- or via our Google group: https://groups.google.com/group/tatoebaproject
+If you're going to work on something that you haven't found in our issues, [contact us](https://github.com/Tatoeba/tatoeba2#need-help) and explain the problem you'd like to solve.
 
 
 ## Pull requests addressing a listed issue
 
 1. About the branch name.
-  * Name your branch based on the issue number: `issue-{number}` (e.g. `issue-123`).
-  * This implies that you shouldn't try to make one pull request for several issues. Instead, make one pull request for each issue.
-  * Your branch name can optionally contain some information about the topic of the pull request: `issue-{number}_{topic-info}` (e.g. `issue-123_search-optimization`).
+    * Name your branch based on the issue number: `issue-{number}` (e.g. `issue-123`).
+    * This implies that you shouldn't try to make one pull request for several issues. Instead, make one pull request for each issue.
+    * Your branch name can optionally contain some information about the topic of the pull request: `issue-{number}_{topic-info}` (e.g. `issue-123_search-optimization`).
 
 2. About the title of your pull request.
-  * If you are not inspired for a title, then you can re-use the same title as the issue you're addressing.
-  * If you prefer to use your own custom title, please try to use a clear title.
-  * Keep it below 150 characters if possible (100 characters is already a long title).
-  * Don't mention the issue number you're trying to address. This information should be in the pull request description.
+    * If you are not inspired for a title, then you can re-use the same title as the issue you're addressing.
+    * If you prefer to use your own custom title, please try to use a clear title.
+    * Keep it below 150 characters if possible (100 characters is already a long title).
+    * Don't mention the issue number you're trying to address. This information should be in the pull request description.
  
 3. About the description of your pull request.
-  * The first line of your description should be: `This pull request addresses issue #{number}.`. This alone can be enough for the description.
-  * You may want to add a summary or some explanation about the changes and choices that you made.
-  * We expect you to test your code locally before you commit. It can happen however that for some reason, you were not able to test something. If that is the case, please mention it in your description.
+    * The first line of your description should be: `This pull request addresses issue #{number}.`. This alone can be enough for the description.
+    * You may want to add a summary or some explanation about the changes and choices that you made.
+    * We expect you to test your code locally before you commit. It can happen however that for some reason, you were not able to test something. If that is the case, please mention it in your description.
 
 
 ## Pull requests addressing an unlisted issue
 
 1. About the name of the branch.
-  * You can name it as you want. Of course, preferably, it should have something to do with the problem you're trying to solve.
-  * Use a dash (`-`) to separate words, e.g. `search-optimization` (rather than `search_optimization` or `searchOptimization`).
+    * You can name it as you want. Of course, preferably, it should have something to do with the problem you're trying to solve.
+    * Use a dash (`-`) to separate words, e.g. `search-optimization` (rather than `search_optimization` or `searchOptimization`).
 
 2. About the title of your pull request.
-  * Try to use a clear title, not too vague.
-  * Keep it below 150 characters if possible (100 characters is already a long title).
+    * Try to use a clear title, not too vague.
+    * Keep it below 150 characters if possible (100 characters is already a long title).
 
 3. About the description of your pull request.
-  * By submitting a pull request that does not address any documented issue, you are basically both submitting an issue and submitting a technical solution for it.
-  * Therefore the first part of your description should explain the problem you're trying to solve. Read our [Guidelines for submitting issues](https://github.com/Tatoeba/tatoeba2/wiki/Guidelines-for-submitting-issues) in order to have a better idea of what we expect to see there.
-  * After explaining the problem, you may want to add a summary or some explanation about the changes and the choices that you made.
-  * We expect you to test your code locally before you commit. It can happen however that for some reason, you were not able to test something. If that is the case, please mention it in your description.
+    * By submitting a pull request that does not address any documented issue, you are basically both submitting an issue and submitting a technical solution for it.
+    * Therefore the first part of your description should explain the problem you're trying to solve. Read our [Guidelines for submitting issues](https://github.com/Tatoeba/tatoeba2/wiki/Guidelines-for-submitting-issues) in order to have a better idea of what we expect to see there.
+    * After explaining the problem, you may want to add a summary or some explanation about the changes and the choices that you made.
+    * We expect you to test your code locally before you commit. It can happen however that for some reason, you were not able to test something. If that is the case, please mention it in your description.
