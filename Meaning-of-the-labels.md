@@ -50,6 +50,14 @@ The severity of an issue does not always correlate with how soon it gets fixed. 
 
 ### Priority
 
-We do not have, and do not plan to have, priority labels.
+We do not have, and do not plan to have, priority labels. 
 
-We used to have such labels (namely `priority:low`, `priority:medium` and `priority:high`) but they have been removed because we do not have any reliable formula to define priority and priority was never a driver for us to solve a certain issue before another.
+We used to have such labels (namely `priority:low`, `priority:medium` and `priority:high`) but they have been removed because we do not have any reliable formula to define priority and it was never a driver for us to solve a certain issue before another.
+
+We however have a label for issues we know we won't be working on at all (or at least not in the next 5-10 years):
+
+* [`out-of-scope`][out-of-scope] - The issue may be a valid enhancement but we decide to abandon it in order to be able to focus on other issues that we consider much much more important.
+
+There are tons of features we could implement to make Tatoeba an even more awesome tool than it is but unfortunately, at some point, we have to face the fact that we cannot do everything, neither can we do everything perfectly. In order to keep the list of issues free of "noise", we close `out-of-scope` issues a few weeks after labeling them, unless there is any reasonable objection.
+
+[out-of-scope]: https://github.com/Tatoeba/tatoeba2/labels/out-of-scope
