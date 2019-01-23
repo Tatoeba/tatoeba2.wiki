@@ -28,7 +28,7 @@ You will need to install Tatoeba on your machine so that you can test your code 
 
 The instructions to install Tatoeba can be found in the [README](https://github.com/Tatoeba/tatoeba2#tatoeba) of the Github repository. If you have any trouble installing and running Tatoeba locally, do not hesitate to ask for help.
 
-Before you dive into the code, you will need to learn about [CakePHP](http://cakephp.org/). We currently use [version **2.9**](https://book.cakephp.org/2.0/en/index.html). Note: Tatoeba's code is located in the `app` folder. You don't really need to look at the other folders.
+Before you dive into the code, you will need to learn about [CakePHP](http://cakephp.org/). We currently use [version **3.6**](https://book.cakephp.org/3.0/en/index.html).
 
 
 ## Your first contributions
