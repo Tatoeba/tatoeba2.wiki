@@ -47,6 +47,8 @@ The issue, its scope or the goal are not clearly identified. More questions or d
 2. Who is affected by the issue? In which way(s)?
 3. What is the goal? What conditions needs to be fulfilled in order to assume that the issue is solved?
 
+Note that this tag also applies to issues labelled as enhancements, because any enhancement needs to solve an actual issue. If we’re just enhancing something for the sake of it, the enhancement might as well not bring any value to anybody, or worse, it might have negative consequences that we’re not foreseeing precisely because of the lack of analysis. Example: adding too many options will eventually clutter the interface.
+
 [unclear]: https://github.com/Tatoeba/tatoeba2/labels/unclear
 
 ## [out-of-scope][out-of-scope]
