@@ -40,6 +40,15 @@ The severity of an issue does not always correlate with how soon it gets fixed. 
 [severity:medium]: https://github.com/Tatoeba/tatoeba2/labels/severity:medium
 [severity:high]: https://github.com/Tatoeba/tatoeba2/labels/severity:high
 
+## [unclear][unclear]
+
+The issue, its the scope or the goal are not clearly identified. More questions or discussion are needed before anyone can start to implement a solution. In order to come up with a good solution, we need clear answers to the following questions:
+1. What issue are we trying to solve? Why is it an issue?
+2. Who is affected by the issue? In which way(s)?
+3. What is the goal? What conditions needs to be fulfilled in order to assume that the issue is solved?
+
+[unclear]: https://github.com/Tatoeba/tatoeba2/labels/unclear
+
 ## [out-of-scope][out-of-scope]
 
 There are tons of features we could implement to make Tatoeba an even more awesome tool than it is but unfortunately, at some point, we have to face the fact that we cannot do everything, neither can we do everything perfectly.
