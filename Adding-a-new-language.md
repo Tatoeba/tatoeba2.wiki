@@ -12,15 +12,14 @@ This is needed to make the language available in the various dropdown lists.
 ## 2. Add the icon
 
 * Language icons are located in [`webroot/img/flags`](https://github.com/Tatoeba/tatoeba2/tree/dev/webroot/img/flags).
-* The icon needs to be a SVG file, named with the ISO 639-3 language code. To convert PNG into SVG, you have 
-- download the icon suggested in .png
-- compress the .png icon - https://compresspng.com/
-- convert it into data URI - https://ezgif.com/image-to-datauri
-- download the [`template`](https://drive.google.com/open?id=1SUwO2Am8P3VNUaXQw1g5kzk9x6VDtgs1)
-- download Notepad++
-- replace `data:image`until ""  width="30" height="20"/></svg>`
+* The icon needs to be a SVG file, named with the ISO 639-3 language code (ex: `ita.svg`). 
 
-* The dimension must be 30x20.
+In case there is no SVG available to use for the icon, you can create a SVG out of a PNG as followed:
+  - Compress the PNG icon (https://compresspng.com/).
+  - Convert it into data URI (https://ezgif.com/image-to-datauri).
+  - Download the [SVG template](https://gist.githubusercontent.com/trang/b23aa7e902059f3be825c9be1e7eea2e/raw/570c2fbfdc325909030a7fb5de97d6d3df585ce4/language-icon-template.svg).
+  - Open the template in a text editor (such as Notepad++).
+  - In the template, replace `{dataURI}` by the string that you got from converting the PNG to data URI.
 
 ## 3. Run the MySQL add\_new\_language() procedure
 
