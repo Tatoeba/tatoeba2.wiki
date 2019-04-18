@@ -28,6 +28,8 @@ The details are described below.
 2) Install Git for Windows from [https://git-scm.com/](https://git-scm.com/).
     * This comes with an extra tool: Git Bash. We will be using Git Bash to run various commands.
 3) Install Composer from [https://getcomposer.org/download/](https://getcomposer.org/download/).
+    * Click on the link "Composer-Setup.exe" on that page.
+    * During the installation, in the 2nd step (Choose the command-line PHP you want to use), it should be `C:\xampp\php\php.exe`.
 
 ## Download the source code and install the dependencies
 
