@@ -29,9 +29,20 @@ This is needed for the statistics page that lists all the languages and the numb
 * Connect to the database and execute the procedure: `CALL add_new_language('<lang>', <listId>);`. Replace `<lang>` with the ISO 639-3 code and `<listId>` with the id of the list that contains the sentences in that language.
 
 
-## 4. Update the sphinx.conf
+## 4. Update SphinxConfShell.php
 
-This needs to be done on the production server, so that users can search sentences in the new language. You can ignore this step for local development if you don't have Sphinx installed. 
+In some cases, the new language will use a script that is not yet handled by the search engine. The new characters need to be defined in the SphinxConfShell.php.
+
+- Open the [/src/Shell/SphinxConfShell.php](https://github.com/Tatoeba/tatoeba2/blob/dev/src/Shell/SphinxConfShell.php) file.
+- Add the Unicode block
+  - in the `$charsetTable` table if the language has spaces to separate words (like in English)
+  - in the `$scriptsWithoutWordBoundaries` table if the language has no spaces (like in Chinese)
+
+Example with Dhivehi: https://github.com/Tatoeba/tatoeba2/pull/1855#issuecomment-480477645
+
+## Deployment on production
+
+You can ignore this step for local development if you don't have Sphinx installed. 
 
 * Generate the sphinx.conf file with the CakePHP shell: 
 ```
@@ -39,5 +50,5 @@ $ bin/cake sphinx_conf > /path/to/sphinx.conf
 ```
 * Index the sentences
 ```
-$ sudo -u sphinxsearch -s indexer --rotate {lang}_main_index {lang}_delta_index
+$ sudo -u manticore -s indexer --rotate {lang}_main_index {lang}_delta_index
 ```
