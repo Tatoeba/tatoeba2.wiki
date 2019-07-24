@@ -3,7 +3,7 @@ Somehow you've stumbled upon Tatoeba, found the project (very?) interesting and 
 
 ## Get in touch with us
 
-The first thing you'll want to do is to [get in touch with us](https://tatoeba.org/eng/contact) and let us know you are interested to contribute as a developer.
+The first thing you'll want to do is to [get in touch with us](https://tatoeba.org/eng/contact) and let us know you are interested in contributing as a developer.
 
 Optionally, you can tell us a bit about yourself:
 
