@@ -7,7 +7,7 @@ This article is about the [labels][1] that we are using in our [issues][2]. Ever
 
 These three labels implicitly carry a priority behind them: we will usually fix regressions first, then bugs, then take care of enhancements. Of course there is a point where bugs are too minor to be worth our time, so we will not fix every bug before we decide to work on enhancements.
 
-Some issues may be labelled `enhancement` instead of `bug` or vice versa. When there is no clear written agreed specifications of what a feature is supposed to do (which is the case with many features of Tatoeba), the line between a bug and an enhancement is not always obvious.
+Be aware that some issues may be labelled `enhancement` instead of `bug` or vice versa. When there is no clear written agreed specifications of what a feature is supposed to do (which is the case with many features of Tatoeba), the line between a bug and an enhancement is not always obvious.
 
 [enhancement]: https://github.com/Tatoeba/tatoeba2/labels/enhancement
 [bug]: https://github.com/Tatoeba/tatoeba2/labels/bug
@@ -15,30 +15,19 @@ Some issues may be labelled `enhancement` instead of `bug` or vice versa. When t
 
 ## [lang-request][lang-request] 
 
-Please have a look at our wiki article [New language request][3] if you wish to request for a new language.
+The `lang-request` label is meant to tag issues requesting to add a new language, or modify a language name or icon.
+Please have a look at our wiki article about [new language requests][3] if you wish to request for a new language.
 
 [lang-request]: https://github.com/Tatoeba/tatoeba2/labels/lang-request
 [3]: http://en.wiki.tatoeba.org/articles/show/new-language-request
 
 
-## [effort:low][effort:low], [effort:medium][effort:medium], [effort:high][effort:high]
+## [good-first-issue][good-first-issue]
 
-The effort label is obviously not going to be always accurate, but it gives an indicator for developers to decide what they want to work on, and when.
+The `good first issue` label is useful for new members who want to join the development team. It is a standard label for which GitHub offers some [extra visibility](https://help.github.com/en/articles/helping-new-contributors-find-your-project-with-labels).
 
-The `effort:low` label is useful for new members who want to join the development team.
+[good-first-issue]: https://github.com/Tatoeba/tatoeba2/labels/good%20first%20issue
 
-[effort:low]: https://github.com/Tatoeba/tatoeba2/labels/effort:low
-[effort:medium]: https://github.com/Tatoeba/tatoeba2/labels/effort:medium
-[effort:high]: https://github.com/Tatoeba/tatoeba2/labels/effort:high
-
-
-## [severity:low][severity:low], [severity:medium][severity:medium], [severity:high][severity:high]
-
-The severity of an issue does not always correlate with how soon it gets fixed. Some issues may be high severity but are very difficult problems, and may require months (or maybe years) to be solved. It does however influence how much effort we want to put into solving it.
-
-[severity:low]: https://github.com/Tatoeba/tatoeba2/labels/severity:low
-[severity:medium]: https://github.com/Tatoeba/tatoeba2/labels/severity:medium
-[severity:high]: https://github.com/Tatoeba/tatoeba2/labels/severity:high
 
 ## [unclear][unclear]
 
@@ -53,10 +42,10 @@ Note that this tag also applies to issues labelled as enhancements, because any 
 
 ## [out-of-scope][out-of-scope]
 
-There are tons of features we could implement to make Tatoeba an even more awesome tool than it is but unfortunately, at some point, we have to face the fact that we cannot do everything, neither can we do everything perfectly.
+There are tons of features we could implement to make Tatoeba an even more awesome tool than it is, but unfortunately, at some point, we have to face the fact that we cannot do everything, neither can we do everything perfectly.
 
-The label `out-of-scope` allows us to mark issues that we know we will not be working on at all, or at least not in the next 5-10 years.
+The label `out of scope` allows us to mark issues that we know we will not be working on at all, or at least not in the forseeable future. You should not make any pull request on issues that are labeled `out of scope`.
 
-In order to keep the list of issues as much as possible "free of noise", we will close `out-of-scope` issues a few weeks after labeling them, unless there is any reasonable objection.
+The issues will remain open for some time, in case anyone has insights to share and convinces us they are not out of scope after all. Otherwise we will eventually close them.
 
 [out-of-scope]: https://github.com/Tatoeba/tatoeba2/labels/out-of-scope
