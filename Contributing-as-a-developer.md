@@ -28,7 +28,7 @@ You will need to install Tatoeba on your machine so that you can test your code 
 
 Just use [Imouto](https://github.com/Tatoeba/imouto) to install Tatoeba. If you have any trouble installing and running Tatoeba locally, do not hesitate to ask for help.
 
-Before you dive into the code, you will need to learn about [CakePHP](http://cakephp.org/). We currently use [version **3.6**](https://book.cakephp.org/3.0/en/index.html).
+Before you dive into the code, you will need to learn about [CakePHP](http://cakephp.org/). There are several versions of CakePHP and we use the version indicated in our [composer.json](https://github.com/Tatoeba/tatoeba2/blob/dev/composer.json#L4).
 
 
 ## Your first contributions
