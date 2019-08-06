@@ -1,4 +1,10 @@
-## Basic rules
+## We don't have a strict code style
+
+It's good enough if you try to stay consistent with the style of the file you are editing. When in doubt, just go with your personal preference. In the end we prefer that you focus on the code than on the code style.
+
+## Just for reference
+
+Below are some of the basic rules that we tried to follow.
 
 1. We use 4 spaces for indentation. No tabs.
 2. Lines should not exceed 85 characters.
@@ -7,7 +13,7 @@
 5. We use underscores for function names in the controllers, camelCase in the models. CSS is a mess, but if you'll be creating new CSS classes, use hyphens.
 6. There's no actual rule regarding the use of single vs. double quotes. Just use the type of quote that makes the most sense to you.
 
-Other rules are more easily explained by an example rather than words. So below is a piece of code that illustrates the main rules for the code style in Tatoeba. This is just to give you a general idea where to put spaces, brackets, parenthesis, etc.
+Below is a piece of code that illustrates the main rules.
 
 ```php
 <?php
@@ -83,42 +89,5 @@ class MyController extends SomeController
 ```
 
 
-## PHP CodeSniffer
-
-In the project's code, in `tools/PHP_CodeSniffer-1.2.1`, you will find the scripts for a tool called PHP CodeSniffer. You can (but are not required to) use this tool to detect code style errors in the files that you've modified.
-
-Here's for example how to run PHP CodeSniffer on the file `app/controllers/activities_controller.php`, from the project root directory:
-
-```
-php tools/PHP_CodeSniffer-1.2.1/scripts/phpcs app/controllers/activities_controller.php
-```
-
-The output will look like this:
-
-```
-FILE: C:\xampp\htdocs\tatoeba2\app\controllers\activities_controller.php
---------------------------------------------------------------------------------
-FOUND 10 ERROR(S) AND 0 WARNING(S) AFFECTING 10 LINE(S)
---------------------------------------------------------------------------------
-   1 | ERROR | End of line character is invalid; expected "\n" but found "\r\n"
-  69 | ERROR | Missing comment for param "$lang" at position 1
-  70 | ERROR | Missing @return tag in function comment
-  77 | ERROR | Expected "if (...) {\n"; found "if(...) {\n"
-  97 | ERROR | Missing @return tag in function comment
- 128 | ERROR | Missing @return tag in function comment
- 133 | ERROR | Expected "if (...) {\n"; found "if (...)\n        {\n"
- 133 | ERROR | There must be a single space between the closing parenthesis and
-     |       | the opening brace of a multi-line IF statement; found 2 spaces
- 153 | ERROR | Expected 1 space after the longest variable name
- 155 | ERROR | Missing @return tag in function comment
- 156 | ERROR | Opening brace should be on a new line
---------------------------------------------------------------------------------
-```
 
 
-## About fixing existing code style errors
-
-You are more than welcome to fix existing code style errors along with your pull requests, but if you do so:
-
-1. Make these fixes in separate commits, otherwise it makes your diff's less easy to review. 
-2. Restrict your fixes only to the functions you have modified for your pull request, to reduce the risk that your fixes create conflicts with other people's pull requests.
