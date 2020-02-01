@@ -20,7 +20,7 @@ This feature still needs a lot of improvement. For instance:
 
 ### Permissions management
 
-The permissions of a user are based mostly on the user's status: depending on whether you are a contributor, advanced contributor, corpus maintainer or admin, you will have access to more or less features. For instance advanced contributors an add tags to a sentence, while regular contributors cannot. Corpus maintainers can delete others’ sentences while other contributors cannot.
+The permissions of a user are based mostly on the user's status: depending on whether you are a contributor, advanced contributor, corpus maintainer or admin, you will have access to more or less features. For instance advanced contributors can add tags to a sentence, while regular contributors cannot. Corpus maintainers can delete others’ sentences while other contributors cannot.
 
 The goal of this project is to design and implement a more refined permission system, with an interface to manage these permissions.
 
@@ -39,7 +39,7 @@ Audio was still a great addition and Tatoeba has received more and more audio co
 
 For instance:
 
-* It is not possible either to attach several audio to a same sentence (to illustrate different accents of a same language for instance).
+* It is not possible either to attach several audio to a same sentence (to illustrate different accents of the same language for instance).
 * Contributors cannot record audio directly through the web page (see this [proof of concept](https://webaudiodemos.appspot.com/AudioRecorder/index.html))
 
 The goal of this project would be to implement the necessary features for a better management the audio content in Tatoeba.
@@ -49,8 +49,8 @@ The goal of this project would be to implement the necessary features for a bett
 
 Tatoeba shares its data via CSV files that can be downloaded from the [Downloads](https://tatoeba.org/eng/downloads) page of the website. CSVs are generated on a weekly basis. Third parties can reuse this data in their projects. However, it's not easy to do so because this approach has many limits:
 
-* Third parties must download the whole corpora. There is no way to download a part of it, for instance only sentences in a given set of languages.
-* We don’t provide diff between versions. Even if a relatively small part of the corpora changed, third parties must download the whole corpora at each new version.
+* Third parties must download the whole corpus. There is no way to download a part of it, for instance only sentences in a given set of languages.
+* We don’t provide diff between versions. Even if a relatively small part of the corpus changed, third parties must download the whole corpus at each new version.
 * The format of the data is documented, yet subject to change at any time. There is no way to notify third parties about this.
 * Third parties must wait a week to get new data.
 * Third parties must do some preliminary work to restructure the data the way they need it.
