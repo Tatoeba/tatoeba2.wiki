@@ -117,7 +117,14 @@ What can we improve in our current system, to provide sentences and translations
 
 **Skills desired:** PHP, SQL, Javascript, CSS
 
-// TODO
+Tatoeba supports today around 350 languages. Our goal, however, is to support every language and to reach this goal, we still have thousands of languages to add.
+
+We have a process for [adding new languages](https://en.wiki.tatoeba.org/articles/show/new-language-request) but this process can be very much improved and could be fully integrated into the website.
+
+- Tatoeba is a linguistic project and yet, there is not really a space dedicated to languages on the website itself.
+- If a user notices that the language they speak or learn is not yet supported, they should be able to find out easily how to request it. Currently, some user may not even know that it is possible to request new languages.
+- Things could be automated so that the addition or modification of a language does not require the intervention of a developer anymore.
+
 
 ## Contact
 
