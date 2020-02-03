@@ -16,6 +16,16 @@ This page lists project ideas as well as general information **for students** wh
 Remember that the ideas listed on this page are only ideas. They are here to give you inspiration on what projects you could do with us but **you are in no way limited to these ideas**.
 
 
+### Translations wanted
+
+**Main mentor:** gillux
+
+**Skills desired:** PHP, SQL, Javascript, CSS
+
+When members contribute a sentence, they sometimes wish somebody could translate it into a language they are learning. At the moment, the only thing they can do is to just wait for somebody to translate it. It may take a long time or never happen.
+
+Similarly, when members want to contribute translations, they don’t know if that’s going to actually help anybody. The only thing they can do is to hope that what they do help. If we had a way to say "I would like somebody to translate my sentences in X into language Y", or "Can anybody provide a translation into X for that specific sentence?", it would connect learners and translators in a more helpful way and build more bonds among members.
+
 ### Sentences wanted
 
 **Main mentor:** Trang
