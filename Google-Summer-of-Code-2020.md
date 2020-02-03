@@ -15,7 +15,6 @@ This page lists project ideas as well as general information **for students** wh
 
 Remember that the ideas listed on this page are only ideas. They are here to give you inspiration on what projects you could do with us but **you are in no way limited to these ideas**.
 
-
 ### Translations wanted
 
 **Main mentor:** gillux
@@ -135,6 +134,13 @@ We have a process for [adding new languages](https://en.wiki.tatoeba.org/article
 - If a user notices that the language they speak or learn is not yet supported, they should be able to find out easily how to request it. Currently, some user may not even know that it is possible to request new languages.
 - Things could be automated so that the addition or modification of a language does not require the intervention of a developer anymore.
 
+### UX improvements
+
+**Main mentor:** gillux
+
+**Skills desired:** UX, UI, design
+
+Tatoeba has room for improvements in terms of user experience. We have started to conduct a few [UX tests](https://en.wiki.tatoeba.org/articles/show/ux-tests) that revealed major flaws in our website. The goal of this project is to identify what kind of people use Tatoeba, how they use it, what problems they face, and to make Tatoeba easier, more useful and more attractive to them. Note that programming is not a requirement for this project, but it would help if you are familiar with CSS and HTML.
 
 ## Contact
 
