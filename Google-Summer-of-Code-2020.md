@@ -1,4 +1,4 @@
-This page lists project ideas as well as general information **for students** who would like to take part in [Google Summer of Code 2020](summerofcode.withgoogle.com/) and be mentored by [Tatoeba](http://tatoeba.org).
+This page lists project ideas as well as general information **for students** who would like to take part in [Google Summer of Code 2020](summerofcode.withgoogle.com/) and be mentored by [Tatoeba](https://tatoeba.org).
 
 ## Mentors
 
@@ -22,9 +22,9 @@ Remember that the ideas listed on this page are only ideas. They are here to giv
 
 **Skills desired:** PHP, SQL, Javascript, CSS
 
-Imagine that you are learning a language, and you are reading some article in this foreign language. You come across new words, and would like to have more example sentences that illustrates the usage of this word. You could go to Tatoeba and search for this word. But what if you don't find any sentence?
+Imagine that you are learning a language, and you are reading some article in this foreign language. You come across a new word, and would like to have more example sentences that illustrate the usage of this word. You could go to Tatoeba and search for this word. But what if you don't find any sentence?
 
-To address this, we made it possible for users to create vocabulary lists. When they add a vocabulary item for which no sentence exists, this item is listed on a page for ["Sentences wanted"](http://tatoeba.org/eng/vocabulary/add_sentences). From this page, contributors can browse vocabulary items with less than 10 sentences, and create sentences for these vocabulary items.
+To address this, we made it possible for users to create vocabulary lists. When they add a vocabulary item for which no sentence exists, this item is listed on a page for ["Sentences wanted" (login required)](https://tatoeba.org/eng/vocabulary/add_sentences). From this page, contributors can browse vocabulary items with less than 10 sentences, and create sentences for these vocabulary items.
 
 This feature still needs a lot of improvement. For instance:
 
@@ -43,7 +43,7 @@ The permissions of a user are based mostly on the user's status: depending on wh
 
 The goal of this project is to design and implement a more refined permission system, with an interface to manage these permissions.
 
-Here are example of things that we cannot do at the moment, and that could be part of the project:
+Here are examples of things that we cannot do at the moment, and that could be part of the project:
 
 * Disallow a user to add new sentences, but still allow them to translate sentences.
 * Restrict the languages in which a user can contribute.
@@ -56,16 +56,16 @@ Here are example of things that we cannot do at the moment, and that could be pa
 
 **Skills desired:** PHP, SQL, Javascript, CSS
 
-Tatoeba provides [audio](http://tatoeba.org/eng/sentences/with_audio) for some sentences. These audio are recorded by volunteers, but due to the fact that audio was initially not at the core of the project, the process of contributing audio is a bit complicated.
+Tatoeba provides [audio](https://tatoeba.org/eng/sentences/with_audio) for some sentences. The audio is recorded by volunteers, but due to the fact that audio was initially not at the core of the project, the process of contributing audio is a bit complicated.
 
 Audio was still a great addition and Tatoeba has received more and more audio contributions over the years. However the audio content lacks many features.
 
 For instance:
 
-* It is not possible either to attach several audio to a same sentence (to illustrate different accents of the same language for instance).
+* It is not possible to attach several audio recordings to a single sentence (to illustrate different accents of the same language for instance).
 * Contributors cannot record audio directly through the web page (see this [proof of concept](https://webaudiodemos.appspot.com/AudioRecorder/index.html))
 
-The goal of this project would be to implement the necessary features for a better management the audio content in Tatoeba.
+The goal of this project would be to implement the necessary features for a better management of the audio content in Tatoeba.
 
 
 ### Better export
@@ -94,9 +94,9 @@ We would love to see more projects reusing our data, but all this is definitely 
 
 As mentioned in the "Better exports" idea above, Tatoeba shares its data and we are always happy to see projects reusing our data. Do you have a nice idea of an app that you could build from it? This can be a GSoC project as well.
 
-Just one thing: make sure you check this [list of projects that uses our corpus](http://a4esl.org/temporary/tatoeba/links.html). Maybe someone else already had the idea before you. So try to find the gaps. Make something innovative!
+Just one thing: make sure you check this [list of projects that uses our corpus](http://a4esl.org/temporary/tatoeba/links.html). Maybe someone else already had the same idea before you. So try to find the gaps. Make something innovative!
 
-Note that this project idea is very tied to the "Better exports" idea, except it tackles the problem from a more concrete angle. Since you will be reusing our data, you will experience real situations where you can see how we can improve the way we share our data. You will be in a better position to find out, or helps us find out, what we could do to make it easier for you (and other people like you) to get started with their projects.
+Note that this project idea is very tied to the "Better exports" idea, except it tackles the problem from a more concrete angle. Since you will be reusing our data, you will experience real situations where you can see how we can improve the way we share our data. You will be in a better position to find out, or help us find out, what we could do to make it easier for you (and other people like you) to get started with their projects.
 
 
 ### Quality
@@ -105,7 +105,7 @@ Note that this project idea is very tied to the "Better exports" idea, except it
 
 **Skills desired:** PHP, SQL, Javascript, CSS
 
-As a collaborative project that is open for anyone to join, one of the challenges that Tatoeba faces constantly is to provide data of good quality. Not all Tatoeba contributors are highly skilled in the language(s) they contribute in, and therefore contributions are not always good: they may contain spelling mistakes or grammatical mistakes, they may not sound natural, the translations may be inaccurate on just plain wrong.
+As a collaborative project that is open for anyone to join, one of the challenges that Tatoeba faces constantly is to provide data of good quality. Not all Tatoeba contributors are highly skilled in the language(s) they contribute in, and therefore contributions are not always good: they may contain spelling mistakes or grammatical mistakes, they may not sound natural, the translations may be inaccurate or just plain wrong.
 
 Although Tatoeba has some mechanisms to manage quality, these mechanisms are not optimal. Users still need to make extra efforts to figure out when they can really rely on a sentence or translation.
 
@@ -117,7 +117,7 @@ What can we improve in our current system, to provide sentences and translations
 
 **Skills desired:** PHP, SQL, Javascript, CSS
 
-Tatoeba supports today around 350 languages. Our goal, however, is to support every language and to reach this goal, we still have thousands of languages to add.
+Currently, Tatoeba supports around 350 languages. Our goal, however, is to support every language and to reach this goal, we still have thousands of languages to add.
 
 We have a process for [adding new languages](https://en.wiki.tatoeba.org/articles/show/new-language-request) but this process can be very much improved and could be fully integrated into the website.
 
@@ -136,12 +136,12 @@ Our email is team@tatoeba.org. This is a good starting point to get in touch wit
 
 ### Public forums
 
-* The [Wall](http://tatoeba.org/wall/index). This is the main place where our community discuss things, ask questions, and exchange ideas.
+* The [Wall](https://tatoeba.org/wall/index). This is the main place where our members discuss things, ask questions, and exchange ideas.
 * The [Google group](https://groups.google.com/forum/#!forum/tatoebaproject). An alternative to the Wall, but it's not used much. You can still post in there if it feels more convenient, we are always reading.
 
 ### Public chat
 
-Just like the Google group, our chatrooms are not very much active, but you are still free to drop by.
+Just like the Google group, our chatrooms are not very active, but you are still free to drop by.
 
 * XMPP chatroom
   * via browser: https://chat.tatoeba.org
