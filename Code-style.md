@@ -6,6 +6,8 @@ It's good enough if you try to stay consistent with the style of the file you ar
 
 Below are some of the basic rules that we tried to follow.
 
+### PHP
+
 1. We use 4 spaces for indentation. No tabs.
 2. Lines should not exceed 85 characters.
 3. Brackets for `class` and `function` are on a new line. All other brackets are on the same line as the statement.
@@ -88,6 +90,8 @@ class MyController extends SomeController
 ?>
 ```
 
+### AngularJS
 
+https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md
 
 
