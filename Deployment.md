@@ -2,11 +2,18 @@ This page describes how Tatoeba is being deployed.
 
 # Production website
 
-1. Create a branch `prod_{YYYY}-{MM}-{DD}`.
+1. Pull any translations from Transifex and commit them.
 
-2. Connect via SSH to the server.
+2. Create a tag `prod_{YYYY}-{MM}-{DD}` and push everything.
+    ```
+    $ git tag prod_{YYYY}-{MM}-{DD}
+    $ git push
+    $ git push --tags
+    ```
 
-3. Pull the code in the `/var/code` directory and switch to the prod branch that was created.
+3. Connect via SSH to the server.
+
+4. Pull the code in the `/var/code` directory and jump to the prod tag that was created.
     ```
     $ cd /var/code
     $ git pull
