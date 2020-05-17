@@ -37,10 +37,10 @@ This page describes how Tatoeba is being deployed.
 
 1. Connect via SSH to the server.
 
-2. Go to the website directory and pull the code.
+2. Go to the website directory and pull the code. (We use `git reset` in order to avoid conflicts with new translations files that are constantly being pulled from Transifex.)
     ```
     $ cd /srv/tatoeba.org/www
-    $ git pull
+    $ git reset --hard origin/dev && git pull
     ```
 
 3. Run migration scripts, if any.
