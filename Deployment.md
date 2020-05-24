@@ -15,11 +15,11 @@ This page describes how Tatoeba is being deployed.
 
 3. Connect via SSH to the server.
 
-4. Pull the code in the `/var/code` directory and jump to the prod tag that was created.
+4. Pull the code in the `/var/code` directory and pull (the branch should be set to master already).
     ```
     $ cd /var/code
+    $ git checkout master
     $ git pull
-    $ git checkout prod_YYYY-MM-DD
     ```
 4. Run the script to create a prod folder ([create-new-prod-folder.sh](https://gist.github.com/trang/84f353c2cbe0fb025342f0ef1781c107)).
     ```
