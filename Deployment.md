@@ -52,7 +52,7 @@ This page describes how Tatoeba is being deployed.
 
 3. Run migration scripts, if any.
     ```
-    $ /bin/cake migrations migrate
+    $ bin/cake migrations migrate
     ```
 
 4. Update assets, if needed.
