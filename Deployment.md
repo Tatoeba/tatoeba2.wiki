@@ -3,6 +3,11 @@ This page describes how Tatoeba is being deployed.
 # Production website
 
 1. Pull any translations from Transifex and commit them.
+    ```
+    $ ./tools/update-translations.sh
+    $ git add src/Locale/
+    $ git commit
+    ```
 
 2. Merge `dev` into `master`, tag as `prod_{YYYY}-{MM}-{DD}` and push everything.
     ```
