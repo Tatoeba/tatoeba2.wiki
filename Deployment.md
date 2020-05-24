@@ -4,8 +4,10 @@ This page describes how Tatoeba is being deployed.
 
 1. Pull any translations from Transifex and commit them.
 
-2. Create a tag `prod_{YYYY}-{MM}-{DD}` and push everything.
+2. Merge `dev` into `master`, tag as `prod_{YYYY}-{MM}-{DD}` and push everything.
     ```
+    $ git checkout master
+    $ git merge dev
     $ git tag prod_{YYYY}-{MM}-{DD}
     $ git push
     $ git push --tags
