@@ -2,13 +2,25 @@ This article should help you look like a pro when submitting a pull request to T
 
 ## Understanding pull requests
 
-This article will not cover what are pull requests and to create a pull request. There are other articles and documentation out there that will explain it better than we can. Google is your friend, but here are some articles that may help:
+This article will not cover in details what are pull requests. There are other articles and documentation out there that will explain it better than we can. Google is your friend, but here are some articles that may help:
 
 * https://help.github.com/articles/using-pull-requests/
 * https://guides.github.com/activities/contributing-to-open-source/#contributing
 * http://www.thinkful.com/learn/github-pull-request-tutorial/#Using-Branches
 * http://readwrite.com/2014/07/02/github-pull-request-etiquette
 
+## Steps summary
+
+Here are the basic steps for creating a pull requests.
+
+1) Create a branch (`git checkout -b <branch_name>`).
+2) Modify the code.
+3) Stage your modifications (`git add <file>`).
+4) Create your commit (`git commit -m "your message"`).
+5) Push your branch (`git push --set-upstream-to origin/<branch_name>`).
+6) Go to the list of branches in your forked repository and click on the "New pull request" button next to the desired branch.
+7) Enter your title and description, then submit.
+8) Once submitted, your pull request should appear in the [Tatoeba/tatoeba2 pull requests](https://github.com/Tatoeba/tatoeba2/pulls).
 
 ## Before you start working on a pull request
 
@@ -17,7 +29,6 @@ There's just one thing you have to do: **let us know**, because we would like to
 If your goal is to solve one of [our issues](https://github.com/Tatoeba/tatoeba2/issues), then post a quick comment on the issue to say "I'd like to work on this".
 
 If you're going to work on something that you haven't found in our issues, [contact us](https://github.com/Tatoeba/tatoeba2#need-help) and explain the problem you'd like to solve.
-
 
 ## Pull requests addressing a listed issue
 
