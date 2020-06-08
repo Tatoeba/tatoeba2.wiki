@@ -62,7 +62,7 @@ This page describes how Tatoeba is being deployed.
 
 5. Reload php-fpm to reset the cache.
     ```
-    $ systemctl reload php7.0-fpm
+    $ systemctl reload php7.3-fpm
     ```
 
 # Adding a new language
