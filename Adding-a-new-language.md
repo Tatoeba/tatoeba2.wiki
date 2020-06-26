@@ -44,11 +44,4 @@ Example with Dhivehi: https://github.com/Tatoeba/tatoeba2/pull/1855#issuecomment
 
 You can ignore this step for local development if you don't have Sphinx installed. 
 
-* Generate the sphinx.conf file with the CakePHP shell: 
-```
-$ bin/cake sphinx_conf > /path/to/sphinx.conf
-```
-* Index the sentences
-```
-$ sudo -u manticore -s indexer --rotate {lang}_main_index {lang}_delta_index
-```
+Follow the instructions on the [*Adding a new language* section of the *Deployment* page](Deployment#adding-a-new-language).
