@@ -26,7 +26,7 @@ If you are new to Git and/or GitHub, you'll have to spend a bit of time learning
 
 You will need to install Tatoeba on your machine so that you can test your code before you submit it to us.
 
-Just use [Imouto](https://github.com/Tatoeba/imouto) to install Tatoeba. If you have any trouble installing and running Tatoeba locally, do not hesitate to ask for help.
+Follow the instructions in the [TatoVM README](https://github.com/Tatoeba/tatoeba2/blob/dev/README.tatovm.md) to install Tatoeba. If you have any trouble installing and running Tatoeba locally, do not hesitate to ask for help.
 
 Before you dive into the code, you will need to learn about [CakePHP](http://cakephp.org/). There are several versions of CakePHP and we use the version indicated in our [composer.json](https://github.com/Tatoeba/tatoeba2/blob/dev/composer.json#L4).
 
