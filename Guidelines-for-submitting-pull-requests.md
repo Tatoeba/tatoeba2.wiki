@@ -17,7 +17,7 @@ Here are the basic steps for creating a pull requests.
 2) Modify the code.
 3) Stage your modifications (`git add <file>`).
 4) Create your commit (`git commit -m "your message"`).
-5) Push your branch (`git push --set-upstream-to origin/<branch_name>`).
+5) Push your branch (`git push --set-upstream origin/<branch_name>`).
 6) Go to the list of branches in your forked repository and click on the "New pull request" button next to the desired branch.
 7) Enter your title and description, then submit.
 8) Once submitted, your pull request should appear in the [Tatoeba/tatoeba2 pull requests](https://github.com/Tatoeba/tatoeba2/pulls).
