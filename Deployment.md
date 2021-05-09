@@ -74,25 +74,14 @@ This page describes how Tatoeba is being deployed.
     CALL add_new_language('xxx', 0000); # replace xxx with the actual ISO code and 0000 with the list number
     ```
 
-2. Regenerate Manticore’s configuration
-    ```sh
-    cp /etc/manticoresearch/manticore.conf /etc/manticoresearch/manticore.conf.bak
-    /var/www-prod/bin/cake sphinx_conf > /etc/manticoresearch/manticore.conf
-    ```
-
-3. Create new indexes
+2. Create new indexes (this automatically reloads Manticore configuration too)
     ```sh
     idx=xxx # replace xxx with the actual ISO code
     /var/www-prod/bin/cake sphinx_indexes update main $idx
     /var/www-prod/bin/cake sphinx_indexes update delta $idx
     ```
 
-4. Make Manticore reload its configuration
-    ```sh
-    echo "RELOAD INDEXES;" | mysql -P9306 --protocol=tcp
-    ```
-
-5. Make sure it works
+3. Make sure it works
     ```sh
     idx=xxx # replace xxx with the actual ISO code
     echo "select id,text_len from ${idx}_main_index,${idx}_delta_index limit 10;" | mysql -P9306 --protocol=tcp
