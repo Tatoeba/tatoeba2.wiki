@@ -17,7 +17,7 @@ This is needed to make the language available in the various dropdown lists.
 In case there is no SVG available to use for the icon, you can create a SVG out of a PNG as followed:
   - Compress the PNG icon (https://compresspng.com/).
   - Convert it into data URI (https://ezgif.com/image-to-datauri).
-  - Download the [SVG template](hhttps://gist.githubusercontent.com/trang/b23aa7e902059f3be825c9be1e7eea2e/raw/a01d4961eb15451a5b3f5b156782465bafb04f43/language-icon-template.svg).
+  - Download the [SVG template](https://gist.githubusercontent.com/trang/b23aa7e902059f3be825c9be1e7eea2e/raw/a01d4961eb15451a5b3f5b156782465bafb04f43/language-icon-template.svg).
   - Open the template in a text editor (such as Notepad++).
   - In the template, replace `{dataURI}` by the string that you got from converting the PNG to data URI.
 
