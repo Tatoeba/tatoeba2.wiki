@@ -3,7 +3,7 @@ Somehow you've stumbled upon Tatoeba, found the project (very?) interesting and 
 
 ## Get in touch with us
 
-The first thing you'll want to do is to [get in touch with us](https://tatoeba.org/eng/contact) and let us know you are interested in contributing as a developer.
+The first thing you'll want to do is to let us know you are interested in contributing as a developer. Simply post a message in the [Discussions](https://github.com/Tatoeba/tatoeba2/discussions)! Or if you prefer to contact us in a more private way, you can write to us at team@tatoeba.org.
 
 Optionally, you can tell us a bit about yourself:
 
