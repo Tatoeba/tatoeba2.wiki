@@ -3,7 +3,7 @@ Here we describe the steps to add a new language in Tatoeba from a development p
 ## 1. Update LanguagesLib.php
 
 * Open the file [`src/Lib/LanguagesLib.php`](https://github.com/Tatoeba/tatoeba2/blob/dev/src/Lib/LanguagesLib.php)
-* Add the language in the in the `$languages` array in the function `languagesInTatoeba()`.
+* Add the language in the `$languages` array in the function `languagesInTatoeba()`.
 * If the language has an ISO 639-1 code, add it in the `$map` array in the function `get_Iso639_3_To_Iso639_1_Map()`.
 * If the language only has one writing system and is written right to left, add the language code in the `$rightToLeftLangs` array in the function `getLanguageDirection($lang)`.
 * If the language has more than one writing system and can be written either right to left or left to right, add the language code in the `$autoLangs` array in the function `getLanguageDirection($lang)`.
@@ -19,7 +19,7 @@ If a SVG file is provided in the language request:
       - Remove comments if there are any. 
       - Remove the "id" attribute from the `<svg>` tag if there is any.
       - Not doing so will trigger an error with the asset build (see for example [issue #2911](https://github.com/Tatoeba/tatoeba2/issues/2911)).
-  - Optionally, if you are familiar enough with SVG, feel free to see if you can optimize the code it to make the file size as small as possible.
+  - Optionally, if you are familiar enough with SVG, feel free to see if you can optimize the code to make the file size as small as possible.
 
 If only a PNG file is provided in the language request, you will need to create a SVG out of this PNG, as followed:
   - Compress the PNG icon (https://compresspng.com/).
@@ -31,7 +31,7 @@ If only a PNG file is provided in the language request, you will need to create 
 
 ## 3. Update SphinxConfShell.php
 
-In some cases, the new language will use a script that is not yet handled by the search engine. The new characters need to be defined in the SphinxConfShell.php otherwise the sentences in the new language cannot be indexed and searched.
+In some cases, the new language will use a script that is not yet handled by the search engine. The new characters need to be defined in the SphinxConfShell.php file, otherwise the sentences in the new language cannot be indexed and searched.
 
 - Open the [/src/Shell/SphinxConfShell.php](https://github.com/Tatoeba/tatoeba2/blob/dev/src/Shell/SphinxConfShell.php) file.
 - Add the Unicode block
