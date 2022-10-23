@@ -14,11 +14,8 @@ Here we describe the steps to add a new language in Tatoeba from a development p
 * The icon needs to be a SVG file, named with the ISO 639-3 language code (ex: `ita.svg`).
 
 If a SVG file is provided in the language request:
-  - Download the file, rename it accordingly and put it in the `webroot/img/flags` folder.
-  - Open the file with a text editor:
-      - Remove comments if there are any. 
-      - Remove the "id" attribute from the `<svg>` tag if there is any.
-      - Not doing so will trigger an error with the asset build (see for example [issue #2911](https://github.com/Tatoeba/tatoeba2/issues/2911)).
+  - Download the file, open it with [SVG Cleaner](https://svgcleaner.com/) and download the cleaned result.
+  - Rename the file according to the ISO 639-3 code and put it in the `webroot/img/flags` folder.
   - Optionally, if you are familiar enough with SVG, feel free to see if you can optimize the code to make the file size as small as possible.
 
 If only a PNG file is provided in the language request, you will need to create a SVG out of this PNG, as followed:
