@@ -21,5 +21,5 @@ Because the Transifex organization discontinued their Transifex API v2 and CLI, 
 
     ```
     cd Tatoeba
-    tx migrate
+    /usr/local/bin/tx migrate
     ```
