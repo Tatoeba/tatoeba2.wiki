@@ -14,6 +14,7 @@ Because the Transifex organization discontinued their Transifex API v2 and CLI, 
     rm tx-linux-amd64.tar.gz
     ```
 
+
 3. [Generate a new token](https://www.transifex.com/user/settings/api/) and copy it into your clipboard.
 
 4. Migrate your `~/.transifexrc` configuration file (it will prompt for your token):
