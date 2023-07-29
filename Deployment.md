@@ -57,12 +57,17 @@ This page describes how Tatoeba is being deployed.
     bin/cake migrations migrate
     ```
 
-4. Update assets, if needed.
+4. Update dependencies if `composer.lock` was modified
+    ```sh
+    composer install
+    ```
+
+5. Update assets, if needed.
     ```sh
     bin/cake asset_compress build -f
     ```
 
-5. Reload php-fpm to reset the cache.
+6. Reload php-fpm to reset the cache.
     ```sh
     systemctl reload php7.3-fpm
     ```
