@@ -39,7 +39,7 @@ If you managed to find an issue you want to work on, you can start right away. J
 
 If you have not found any issue you could work on, somebody (most likely [@trang](https://github.com/trang)) will try to find for you an issue that should be easy enough to get started.
 
-It is recommended that you first work on a couple of easy tasks to get a clearer idea of Tatoeba works. Once you are comfortable with it, you can move on to more difficult tasks.
+It is recommended that you first work on a couple of easy tasks to get a clearer idea of how Tatoeba works. Once you are comfortable with it, you can move on to more difficult tasks.
 
 ## Our workflow
 
