@@ -33,7 +33,7 @@ Before you dive into the code, you will need to learn about [CakePHP](http://cak
 
 ## Your first contributions
 
-You can take a look at our [issues](https://github.com/Tatoeba/tatoeba2/issues) and see if there's any problem listed in there that you'd like to try and solve. If you prefer to have a more organized view of the issues, you can check this [wiki page from @agrodet](https://github.com/agrodet/tatoeba2/wiki/Issues-classification) who categorized the issues into various topics.
+You can take a look at our [issues](https://github.com/Tatoeba/tatoeba2/issues) and see if there's any problem listed in there that you'd like to try and solve. If you prefer to have a more organized view of the issues, you can check this [wiki page from @agrodet](https://github.com/agrodet/tatoeba2/wiki/Issues-classification) who categorized the issues into various topics. For starters, we recommend that you try solving one of the [good first issues](https://github.com/Tatoeba/tatoeba2/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22%20) to get familiar with the code base.
 
 If you managed to find an issue you want to work on, you can start right away. Just let us know that you want to work on that issue by posting a comment saying "I would like to work on this issue". This ensures that aren't two people working at the same time on the same thing. Do not hesitate to ask questions if the issue does not have enough information.
 
