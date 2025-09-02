@@ -7,7 +7,7 @@ This page describes how Tatoeba is being deployed.
     ./tools/update-translations.sh
     git add src/Locale/
     git commit -m "Pull translations from Transifex"
-    git show | grep -E '^(diff|\+msgstr "[^"])' | less # optionally have a look at the new UI strings
+    git show | grep -E '^(diff|\+msgstr[^ ]* "[^"])' | less # optionally have a look at the new UI strings
     git push
     ```
 
