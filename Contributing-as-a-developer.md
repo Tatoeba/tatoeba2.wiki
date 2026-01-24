@@ -1,9 +1,8 @@
 Somehow you've stumbled upon Tatoeba, found the project (very?) interesting and would like to contribute to it as a developer. This article is here to help you get started.
 
+## Introduction
 
-## Get in touch with us
-
-The first thing you'll want to do is to let us know you are interested in contributing as a developer. Simply post a message in the [Discussions](https://github.com/Tatoeba/tatoeba2/discussions)! Or if you prefer to contact us in a more private way, you can write to us at team@tatoeba.org.
+If you want to skip introductions and start coding already, you can skip this section. Otherwise, if you'd like some guidance on how to get started, please let us know you are interested in contributing as a developer. Simply post a message in the [Discussions](https://github.com/Tatoeba/tatoeba2/discussions)! Or if you prefer to contact us in a more private way, you can write to us at team@tatoeba.org.
 
 Optionally, you can tell us a bit about yourself:
 
