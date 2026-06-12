@@ -54,7 +54,7 @@ This page describes how Tatoeba is being deployed.
 
 3. Run migration scripts, if any.
     ```sh
-    bin/cake migrations migrate
+    bin/cake migrations migrate && bin/cake migrations migrate -p Queue
     ```
 
 4. Update dependencies if `composer.lock` was modified
