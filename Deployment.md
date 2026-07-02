@@ -52,14 +52,14 @@ This page describes how Tatoeba is being deployed.
     git reset --hard origin/dev && git pull
     ```
 
-3. Run migration scripts, if any.
-    ```sh
-    bin/cake migrations migrate && bin/cake migrations migrate -p Queue
-    ```
-
-4. Update dependencies if `composer.lock` was modified
+3. Update dependencies if `composer.lock` was modified
     ```sh
     composer install
+    ```
+
+4. Run migration scripts, if any.
+    ```sh
+    bin/cake migrations migrate && bin/cake migrations migrate -p Queue
     ```
 
 5. Update assets, if needed.
