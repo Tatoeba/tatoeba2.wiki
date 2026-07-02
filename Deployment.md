@@ -62,7 +62,7 @@ This page describes how Tatoeba is being deployed.
     bin/cake migrations migrate && bin/cake migrations migrate -p Queue
     ```
 
-5. Clear all CakePHP caches are rebuild assets.
+5. Clear all CakePHP caches and rebuild assets.
     ```sh
     bin/cake cache clear_all && bin/cake asset_compress build -f
     ```
